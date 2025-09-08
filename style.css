@@ -1,0 +1,182 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #ebeec9, #cfc970);
+    }
+
+    header {
+      background-color: #ffffff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header img {
+      width: 100px;
+    }
+   
+    
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #dfe24e;
+      padding: 10px;
+    }
+
+    nav a {
+      margin: 0 20px;
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: bold;
+    }
+
+  
+
+.titulo-index{
+  text-align: center;
+  margin-top: 50px;
+  color: white;
+}
+
+.logo-index{
+  width: 300px;
+  height: 300px;
+}
+
+.tarjeta-nosotros{
+  text-align: center;
+  margin-left: 200px;
+  margin-top: 100px;
+  background-color: #d1d14e;
+  color: white;
+  width: 900px;
+  height: 300px;
+  border-radius: 15px;
+}
+
+.bacon-king{
+  height: 200px;
+  width: 150px;
+}
+
+.chedar-crispy{
+  height: 200px;
+  width: 150px;
+}
+
+.guacamole-doble{
+  height: 200px;
+  width: 150px;
+}
+
+.extraburguer{
+  height: 200px;
+  width: 150px;
+}
+
+.stacker{
+  height: 200px;
+  width: 150px;
+}
+
+.napolitano{
+  height: 200px;
+  width: 150px;
+}
+
+.primerafila{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.segundafila{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.t1{
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 220px;
+  margin-left: 50px;
+}
+
+.t2{
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 220px;
+  margin-left: 50px;
+}
+
+.t1-1{
+  text-align: center;
+}
+
+/* Centramos todo el contenido */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+/* Lista del carrito */
+#lista-carrito {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+#lista-carrito li {
+  background: white;
+  padding: 15px;
+  margin: 10px auto;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Botones generales del carrito (rojos) */
+#vaciar-carrito,
+#lista-carrito button {
+  background-color: #e63946;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#vaciar-carrito:hover,
+#lista-carrito button:hover {
+  background-color: #b22222;
+}
+
+/* Botones de agregar (verdes) */
+.boton-carrito {
+  background-color: #2ecc71;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.boton-carrito:hover {
+  background-color: #27ae60;
+}
